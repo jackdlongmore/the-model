@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="leg-up-build" content="6e8634008eb119dafe0acd05894cffb583b20a1851b60ffc7627e4e7fc8e07ae">
+<meta name="leg-up-build" content="cdd4e5ff813c12bbd54021f6de10e36bf83f8719d7c8eb73607f9e9b7d512b85">
 <meta name="robots" content="noindex, nofollow">
 <script type="text/javascript" src="https://js-cdn.dynatrace.com/jstag/173eb6dfd63/bf24109ybg/df5f4fd0137cca37_complete.js" crossorigin="anonymous"></script>
 <meta charset="utf-8">
@@ -303,6 +303,19 @@ footer .fm{height:58px;aspect-ratio:0.9607;flex:none;background:var(--mascot) ce
 .po-list .ln small{font-size:11px;color:var(--muted)}
 .po-list .po-a,.po.atl .po-list .po-n{display:none}
 .po.atl .po-list .po-a{display:block}
+.lv{max-width:640px;margin:14px 0 6px;padding:14px 16px 12px;background:var(--panel);border:2px solid var(--coral);border-radius:16px}
+.lv h2{margin:0 0 8px;display:flex;align-items:center;gap:8px}
+.lv .dot{width:10px;height:10px;border-radius:50%;background:var(--coral);animation:lvp 1.6s ease-in-out infinite}
+@keyframes lvp{50%{opacity:.35}}
+@media(prefers-reduced-motion:reduce){.lv .dot{animation:none}}
+.lv-list{list-style:none;margin:0;padding:0}
+.lv-list li{display:flex;align-items:center;gap:10px;padding:9px 0;border-top:1px solid var(--line)}
+.lv-list li:first-child{border-top:0}
+.lv-t{flex:none;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;padding:3px 8px;border-radius:99px;background:var(--line);color:var(--ink)}
+.lv-t.bb{background:var(--mintd);color:#fff}
+.lv-b b{display:block;font-size:15px}
+.lv-b small{font-size:12px;color:var(--muted)}
+.lv~.board{margin-top:0}.lv~.board .grp:first-child h2{color:var(--ink)}.lv~.board .grp:first-child span{color:var(--muted)}
 </style>
 <style>#today,#todayNav{display:none!important}</style></head>
 <body>
@@ -323,7 +336,7 @@ footer .fm{height:58px;aspect-ratio:0.9607;flex:none;background:var(--mascot) ce
   <div>
     <div class="wk">Conference championship week · Dec 4–7 · Friday card</div>
     <h1><span class="mark">The Leg Up</span><span class="vh">: </span><span class="tagrow"><span class="rule"></span><span class="tag">Picks &amp; Preview</span></span></h1>
-    <p class="sub">College Football Week 14 (conference title games, Friday and Saturday) and NFL Week 13 (Sunday and Monday). No best bets this week: nothing has the model plus two independent signals with the line holding. Leans are listed for information. <span class="upd">Updated Sunday, Dec 6 at 2:43 PM ET.</span> The Saturday and Sunday morning checks email an alert only if a line, injury or forecast changes. Next full card: Monday's early-line college run (Army–Navy and bowl lines).</p>
+    <p class="sub">College Football Week 14 (conference title games, Friday and Saturday) and NFL Week 13 (Sunday and Monday). No best bets this week: nothing has the model plus two independent signals with the line holding. Leans are listed for information. <span class="upd">Updated Sunday, Dec 6 at 3:11 PM ET.</span> The Saturday and Sunday morning checks email an alert only if a line, injury or forecast changes. Next full card: Monday's early-line college run (Army–Navy and bowl lines).</p>
   </div>
   <div class="recs"><span class="mascot" aria-hidden="true"></span>
     <div class="rec"><i>Best Bets</i><b>9–3</b><small>All best bets<br>+5.1 units<br>This week 0–0</small></div>
@@ -351,6 +364,14 @@ footer .fm{height:58px;aspect-ratio:0.9607;flex:none;background:var(--mascot) ce
       <li><span class="sd">12</span><span class="tm">Boise State</span><span class="rd">SF</span><span class="ln"><span class="po-n"><b>−21.3</b><small>92% win</small></span><span class="po-a"><b>−22.8</b><small>93% win</small></span></span></li>
     </ol>
     <p class="note">Toughest to easiest. QF / SF / Final = the earliest round they could meet. Spreads are the gap in SP+ power ratings (ESPN), Dec 5, 2026.</p>
+  </section>
+  <section id="live" class="lv">
+    <h2><span class="dot" aria-hidden="true"></span>Playing now</h2>
+    <ul class="lv-list">
+      <li><span class="lv-t">Lean</span><span class="lv-b"><b>Browns +7 vs Cincinnati</b><small>Kicked off Sun 1:00 PM ET · ½ unit · line we took</small></span></li>
+      <li><span class="lv-t">Lean</span><span class="lv-b"><b>Commanders / Titans UNDER 43</b><small>Kicked off Sun 1:00 PM ET · ½ unit · line we took</small></span></li>
+    </ul>
+    <p class="note">These games have started. Each moves into the record once it is graded.</p>
   </section>
   <section class="today" id="today" hidden><h2 id="todayTitle">Today's slate</h2><div class="ts" id="todaySub"></div><div class="tg" id="todayList"></div><p class="more" id="todayMore" hidden></p></section>
   <section class="jack" id="jack" hidden><h2>Jack's picks</h2><div class="js">My own calls for this game, not the model's. Not counted in the best bets or leans records.</div><div class="jl" id="jackList"></div></section>
