@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="leg-up-build" content="16e0aa234432c5c6fee54c7154f7887f3df8e17d7250bd4d5b2cc8f319a8db47">
+<meta name="leg-up-build" content="6e8634008eb119dafe0acd05894cffb583b20a1851b60ffc7627e4e7fc8e07ae">
 <meta name="robots" content="noindex, nofollow">
 <script type="text/javascript" src="https://js-cdn.dynatrace.com/jstag/173eb6dfd63/bf24109ybg/df5f4fd0137cca37_complete.js" crossorigin="anonymous"></script>
 <meta charset="utf-8">
@@ -283,7 +283,9 @@ footer .fm{height:58px;aspect-ratio:0.9607;flex:none;background:var(--mascot) ce
 @keyframes leaf-fall{from{transform:translate3d(0,0,0)}to{transform:translate3d(var(--dx),calc(100vh + 80px),0)}}
 @keyframes leaf-sway{from{transform:translateX(-14px) rotate(-35deg)}to{transform:translateX(14px) rotate(55deg)}}
 @media(prefers-reduced-motion:reduce){.leaves{display:none}}
-.po{max-width:620px}
+.po{max-width:640px;margin:18px 0 6px;padding:16px 16px 14px;background:var(--panel);border:2px solid var(--navy);border-radius:16px}
+@media(min-width:900px){.po{margin-top:clamp(-96px,-8vw,-70px);position:relative}}
+.po~.board{margin-top:0}.po~.board .grp:first-child h2{color:var(--ink)}.po~.board .grp:first-child span{color:var(--muted)}
 .po .po-k{color:var(--mintd);font:700 14px/1 "Barlow Condensed",sans-serif;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
 .po h2{margin-top:0}
 .po .lede{margin-bottom:12px}
@@ -321,7 +323,7 @@ footer .fm{height:58px;aspect-ratio:0.9607;flex:none;background:var(--mascot) ce
   <div>
     <div class="wk">Conference championship week · Dec 4–7 · Friday card</div>
     <h1><span class="mark">The Leg Up</span><span class="vh">: </span><span class="tagrow"><span class="rule"></span><span class="tag">Picks &amp; Preview</span></span></h1>
-    <p class="sub">College Football Week 14 (conference title games, Friday and Saturday) and NFL Week 13 (Sunday and Monday). No best bets this week: nothing has the model plus two independent signals with the line holding. Leans are listed for information. <span class="upd">Updated Sunday, Dec 6 at 2:38 PM ET.</span> The Saturday and Sunday morning checks email an alert only if a line, injury or forecast changes. Next full card: Monday's early-line college run (Army–Navy and bowl lines).</p>
+    <p class="sub">College Football Week 14 (conference title games, Friday and Saturday) and NFL Week 13 (Sunday and Monday). No best bets this week: nothing has the model plus two independent signals with the line holding. Leans are listed for information. <span class="upd">Updated Sunday, Dec 6 at 2:43 PM ET.</span> The Saturday and Sunday morning checks email an alert only if a line, injury or forecast changes. Next full card: Monday's early-line college run (Army–Navy and bowl lines).</p>
   </div>
   <div class="recs"><span class="mascot" aria-hidden="true"></span>
     <div class="rec"><i>Best Bets</i><b>9–3</b><small>All best bets<br>+5.1 units<br>This week 0–0</small></div>
@@ -330,17 +332,6 @@ footer .fm{height:58px;aspect-ratio:0.9607;flex:none;background:var(--mascot) ce
 </div></header>
 
 <main class="wrap">
-  <section class="today" id="today" hidden><h2 id="todayTitle">Today's slate</h2><div class="ts" id="todaySub"></div><div class="tg" id="todayList"></div><p class="more" id="todayMore" hidden></p></section>
-  <section class="jack" id="jack" hidden><h2>Jack's picks</h2><div class="js">My own calls for this game, not the model's. Not counted in the best bets or leans records.</div><div class="jl" id="jackList"></div></section>
-  <div class="board" id="board"></div>
-
-  <div class="grp lg"><h2>Leans</h2><strong>Shown for information, ½ unit at most, tracked separately from the record</strong></div>
-  <div class="leans" id="leans"></div>
-  <div class="two">
-    <div class="box av"><h3>Staying away</h3><ul id="avoid"></ul></div>
-    <div class="box hw"><h3>How a lean becomes a best bet</h3><ul><li>The model and at least two independent signals agree</li><li>The line hasn't moved against us</li><li>No correlated best bet in the same game</li><li>Confidence tiers: <b>Solid</b> is a good bet with a real edge, <b>Strong</b> adds strong supporting signals, and <b>Top play</b> is rare. Every tier is a bet worth making; leans sit below Solid. Confidence is separate from edge size.</li></ul></div>
-  </div>
-
   <section id="playoff" class="po">
     <div class="po-k">College Football Playoff</div>
     <h2>Georgia vs. the Field</h2>
@@ -361,6 +352,16 @@ footer .fm{height:58px;aspect-ratio:0.9607;flex:none;background:var(--mascot) ce
     </ol>
     <p class="note">Toughest to easiest. QF / SF / Final = the earliest round they could meet. Spreads are the gap in SP+ power ratings (ESPN), Dec 5, 2026.</p>
   </section>
+  <section class="today" id="today" hidden><h2 id="todayTitle">Today's slate</h2><div class="ts" id="todaySub"></div><div class="tg" id="todayList"></div><p class="more" id="todayMore" hidden></p></section>
+  <section class="jack" id="jack" hidden><h2>Jack's picks</h2><div class="js">My own calls for this game, not the model's. Not counted in the best bets or leans records.</div><div class="jl" id="jackList"></div></section>
+  <div class="board" id="board"></div>
+
+  <div class="grp lg"><h2>Leans</h2><strong>Shown for information, ½ unit at most, tracked separately from the record</strong></div>
+  <div class="leans" id="leans"></div>
+  <div class="two">
+    <div class="box av"><h3>Staying away</h3><ul id="avoid"></ul></div>
+    <div class="box hw"><h3>How a lean becomes a best bet</h3><ul><li>The model and at least two independent signals agree</li><li>The line hasn't moved against us</li><li>No correlated best bet in the same game</li><li>Confidence tiers: <b>Solid</b> is a good bet with a real edge, <b>Strong</b> adds strong supporting signals, and <b>Top play</b> is rare. Every tier is a bet worth making; leans sit below Solid. Confidence is separate from edge size.</li></ul></div>
+  </div>
 
   <section id="ask" hidden>
     <h2>Ask the model</h2>
